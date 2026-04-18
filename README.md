@@ -20,7 +20,6 @@ Football_Predictor/
 │   └── predict_match.py   # Interactive prediction script
 ├── README.md              # Project documentation
 ├── WALKTHROUGH.md         # Step-by-step guide on how to use the project
-├── REPORT.md              # In-depth analysis report of the methodology
 └── requirements.txt       # Python dependencies
 ```
 
